@@ -1,6 +1,6 @@
 import io
 import magic
-from Typing import Tuple, Optional
+from typing import Tuple, Optional
 
 import pdfplumber
 from docx import Document
