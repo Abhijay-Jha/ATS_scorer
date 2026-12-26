@@ -14,3 +14,7 @@ __pycache__/
 
 # VS Code settings
 .vscode/
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
