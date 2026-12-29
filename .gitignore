@@ -18,3 +18,18 @@ __pycache__/
 # Jupyter Notebook temporary files
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
+
+# Jupyter temporary files
+.virtual_documents/
+
+# Training checkpoints
+Jupyter Notebooks/checkpoints/
+
+# Trained model weights
+Jupyter Notebooks/models/
+
+# Generated embeddings
+Jupyter Notebooks/resume_embeddings.pkl
+
+# Raw training dataset (cleaned dataset is already tracked)
+Jupyter Notebooks/dataset/resume_JD_pairs.csv
